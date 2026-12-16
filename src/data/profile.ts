@@ -7,7 +7,7 @@ export const cvUrl = `${BASE}cv/Francesco_Baiocchi_CV.pdf`;
 
 export const social: SocialLinks = {
     github: 'https://github.com/francescobaio',
-    linkedin: 'https://www.linkedin.com/in/francesco-baiocchi-1aa2a2276/',
+    linkedin: 'https://www.linkedin.com/in/francesco-baiocchi/',
     email: 'mailto:francesco.baiocchi16@gmail.com',
 };
 
